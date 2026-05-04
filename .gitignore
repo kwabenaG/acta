@@ -1,0 +1,20 @@
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# Python
+demo/.venv/
+__pycache__/
+*.pyc
+
+# Go
+/bin/
+/server
+*.test
+*.out
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
